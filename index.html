@@ -878,92 +878,32 @@
             // Check scroll for FAB and Sticky Nav
             window.addEventListener('scroll', handleScroll);
         });
-        function processRespiScreen(isReRender = false) {
-            // Get values only if not a language re-render
-            let name, age, loc, outdoor, smoke, asthma, allergy, cough;
+
+        function navigate(viewId) {
+            // Hide all views
+            document.querySelectorAll('.view-section').forEach(el => {
+                el.classList.remove('active');
+            });
             
-            if (!isReRender) {
-                name = document.getElementById('rs-name').value;
-                age = parseInt(document.getElementById('rs-age').value);
-                loc = document.getElementById('rs-location').value;
-                outdoor = parseInt(document.getElementById('rs-outdoor').value);
-                smoke = document.getElementById('rs-smoke').checked;
-                asthma = document.getElementById('rs-asthma').checked;
-                allergy = document.getElementById('rs-allergy').checked;
-                cough = document.getElementById('rs-cough').checked;
-
-                // Update State base data
-                state.user.name = name;
-                state.user.dataEntered = true;
-                
-                // Algorithm Simulation (Mock AI weights)
-                let riskPoints = 0;
-                if (age > 60 || age < 12) riskPoints += 15;
-                else if (age > 45) riskPoints += 5;
-                if (loc === 'high') riskPoints += 20;
-                else if (loc === 'medium') riskPoints += 10;
-                riskPoints += (outdoor * 2.5); 
-                if (smoke) riskPoints += 25;
-                if (asthma) riskPoints += 20;
-                if (allergy) riskPoints += 10;
-                if (cough) riskPoints += 10;
-
-                state.urviScore = Math.min(100, Math.round(riskPoints));
-                state.respiScore = Math.round((state.urviScore / 100) * 100);
+            // Show target view
+            const targetView = document.getElementById('view-' + viewId);
+            if (targetView) {
+                targetView.classList.add('active');
             }
-
-            const urvi = state.urviScore;
-            const scorePct = state.respiScore;
-
-            // Determine Category with i18n
-            let cat = translations[state.lang].cat_low, color = '#2ECC71', desc = translations[state.lang].desc_low;
-            if (urvi > 75) { cat = translations[state.lang].cat_high; color = '#E74C3C'; desc = translations[state.lang].desc_high; state.riskLevel = 'High'; }
-            else if (urvi > 45) { cat = translations[state.lang].cat_mod; color = '#F39C12'; desc = translations[state.lang].desc_mod; state.riskLevel = 'Moderate'; }
-            else { state.riskLevel = 'Low'; }
-
-            // Update UI
-            document.getElementById('rs-empty-state').classList.add('hidden');
-            const resultState = document.getElementById('rs-result-state');
-            resultState.classList.remove('hidden');
-            
-            if(!isReRender) resultState.classList.add('animate-slide-up');
-
-            // Set UI Visuals
-            const ring = document.getElementById('rs-ring');
-            ring.style.stroke = color;
-            ring.setAttribute('stroke-dasharray', `${scorePct}, 100`);
-            document.getElementById("rs-score-text").innerHTML = scorePct + '%';
-            
-            document.getElementById('rs-badge').innerText = cat;
-            document.getElementById('rs-badge').style.backgroundColor = color + '20';
-            document.getElementById('rs-badge').style.color = color;
-            document.getElementById('rs-desc').innerText = desc;
-
-            const gaugeFill = document.getElementById('urvi-fill');
-            const rotation = -180 + ((urvi / 100) * 180);
-            gaugeFill.style.transform = `rotate(${rotation}deg)`;
-            document.getElementById('urvi-number').innerHTML = urvi;
-
-            let urviCatText = urvi < 30 ? 'Healthy' : (urvi < 50 ? 'Low' : (urvi < 75 ? 'Medium' : 'High Vulnerability'));
-            document.getElementById('urvi-category').innerText = urviCatText;
-
-            if(!isReRender) showToast(state.lang === 'en' ? 'AI Simulation Complete' : 'AI Simulation Selesai', 'success');
-            updateDashboardData();
-        }
 
             // Update Nav styling
             document.querySelectorAll('.nav-link').forEach(el => {
                 el.classList.remove('active');
-                if(el.innerText.toLowerCase().includes(viewId.replace('-','').substring(0,4))) {
-                    el.classList.add('active'); // fuzzy match for simple active state
+                if (el.getAttribute('onclick') && el.getAttribute('onclick').includes(viewId)) {
+                    el.classList.add('active');
                 }
             });
 
             // Specific view logic trigger
             if(viewId === 'dashboard') updateDashboardData();
-            if(viewId === 'coach' && state.dataEntered) {
-                document.getElementById('coach-urvi-display').innerText = state.urviScore;
-            }
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function toggleMobileMenu() {
@@ -1063,83 +1003,103 @@
             });
         }
 
-        function processRespiScreen() {
-            // Get values
-            const name = document.getElementById('rs-name').value;
-            const age = parseInt(document.getElementById('rs-age').value);
-            const loc = document.getElementById('rs-location').value;
-            const outdoor = parseInt(document.getElementById('rs-outdoor').value);
-            const smoke = document.getElementById('rs-smoke').checked;
-            const asthma = document.getElementById('rs-asthma').checked;
-            const allergy = document.getElementById('rs-allergy').checked;
-            const cough = document.getElementById('rs-cough').checked;
-
-            // Algorithm Simulation (Mock AI weights)
-            let riskPoints = 0;
+        function processRespiScreen(isReRender = false) {
+            let name, age, loc, outdoor, smoke, asthma, allergy, cough;
             
-            // Age factor
-            if (age > 60 || age < 12) riskPoints += 15;
-            else if (age > 45) riskPoints += 5;
+            // Get values only if not a language re-render
+            if (!isReRender) {
+                name = document.getElementById('rs-name').value;
+                age = parseInt(document.getElementById('rs-age').value);
+                loc = document.getElementById('rs-location').value;
+                outdoor = parseInt(document.getElementById('rs-outdoor').value);
+                smoke = document.getElementById('rs-smoke').checked;
+                asthma = document.getElementById('rs-asthma').checked;
+                allergy = document.getElementById('rs-allergy').checked;
+                cough = document.getElementById('rs-cough').checked;
 
-            // Environment
-            if (loc === 'high') riskPoints += 20;
-            else if (loc === 'medium') riskPoints += 10;
+                // Update State base data
+                state.user.name = name;
+                state.user.dataEntered = true;
+                
+                // Algorithm Simulation (Mock AI weights)
+                let riskPoints = 0;
+                if (age > 60 || age < 12) riskPoints += 15;
+                else if (age > 45) riskPoints += 5;
+                
+                if (loc === 'high') riskPoints += 20;
+                else if (loc === 'medium') riskPoints += 10;
+                
+                riskPoints += (outdoor * 2.5); 
+                
+                if (smoke) riskPoints += 25;
+                if (asthma) riskPoints += 20;
+                if (allergy) riskPoints += 10;
+                if (cough) riskPoints += 10;
 
-            // Exposure
-            riskPoints += (outdoor * 2.5); 
+                state.urviScore = Math.min(100, Math.round(riskPoints));
+                state.respiScore = Math.round((state.urviScore / 100) * 100);
+            }
 
-            // Health History
-            if (smoke) riskPoints += 25;
-            if (asthma) riskPoints += 20;
-            if (allergy) riskPoints += 10;
-            if (cough) riskPoints += 10;
+            const urvi = state.urviScore;
+            const scorePct = state.respiScore;
 
-            // Normalize to 0-100
-            let urvi = Math.min(100, Math.round(riskPoints));
-            let scorePct = Math.round((urvi / 100) * 100);
-
-            // Determine Category
-            let cat = 'Low Risk', color = '#2ECC71', desc = '';
-            if (urvi > 75) { cat = 'High Risk'; color = '#E74C3C'; desc = 'Risiko pernapasan tinggi. Sangat disarankan rutin menggunakan VITABREATH Spray dan masker di luar ruangan.'; state.riskLevel = 'High'; }
-            else if (urvi > 45) { cat = 'Moderate Risk'; color = '#F39C12'; desc = 'Risiko moderat. Pertimbangkan penggunaan proteksi saat AQI menunjukkan angka tidak sehat.'; state.riskLevel = 'Moderate'; }
-            else { desc = 'Risiko relatif rendah. Jaga pola hidup sehat dan pantau AQI sebelum aktivitas panjang.'; state.riskLevel = 'Low'; }
-
-            // Update State
-            state.user.name = name;
-            state.user.dataEntered = true;
-            state.urviScore = urvi;
-            state.respiScore = scorePct;
+            // Determine Category with i18n
+            let cat = translations[state.lang].cat_low, color = '#2ECC71', desc = translations[state.lang].desc_low;
+            if (urvi > 75) { 
+                cat = translations[state.lang].cat_high; 
+                color = '#E74C3C'; 
+                desc = translations[state.lang].desc_high; 
+                state.riskLevel = 'High'; 
+            } else if (urvi > 45) { 
+                cat = translations[state.lang].cat_mod; 
+                color = '#F39C12'; 
+                desc = translations[state.lang].desc_mod; 
+                state.riskLevel = 'Moderate'; 
+            } else { 
+                state.riskLevel = 'Low'; 
+            }
 
             // Update UI
             document.getElementById('rs-empty-state').classList.add('hidden');
             const resultState = document.getElementById('rs-result-state');
             resultState.classList.remove('hidden');
-            resultState.classList.add('animate-slide-up');
 
-            // Animate Ring
             const ring = document.getElementById('rs-ring');
-            ring.style.stroke = color;
-            setTimeout(() => { ring.setAttribute('stroke-dasharray', `${scorePct}, 100`); }, 100);
+            const gaugeFill = document.getElementById('urvi-fill');
+            const rotation = -180 + ((urvi / 100) * 180);
+
+            if(!isReRender) {
+                resultState.classList.add('animate-slide-up');
+                
+                // Animate elements
+                ring.style.stroke = color;
+                setTimeout(() => { ring.setAttribute('stroke-dasharray', `${scorePct}, 100`); }, 100);
+                animateValue("rs-score-text", 0, scorePct, 1500, true);
+                
+                gaugeFill.style.transform = `rotate(${rotation}deg)`;
+                animateValue("urvi-number", 0, urvi, 1500);
+
+                showToast(state.lang === 'en' ? 'AI Simulation Complete' : 'AI Simulation Selesai', 'success');
+            } else {
+                // Instant update for language toggle
+                ring.style.stroke = color;
+                ring.setAttribute('stroke-dasharray', `${scorePct}, 100`);
+                document.getElementById("rs-score-text").innerHTML = scorePct + '%';
+                
+                gaugeFill.style.transform = `rotate(${rotation}deg)`;
+                document.getElementById('urvi-number').innerHTML = urvi;
+            }
             
-            // Animate Numbers
-            animateValue("rs-score-text", 0, scorePct, 1500, true);
-            
+            // Text Updates
             document.getElementById('rs-badge').innerText = cat;
             document.getElementById('rs-badge').style.backgroundColor = color + '20';
             document.getElementById('rs-badge').style.color = color;
             document.getElementById('rs-desc').innerText = desc;
 
-            // Animate Gauge URVI
-            const gaugeFill = document.getElementById('urvi-fill');
-            // Rotation mapping: -180deg (0) to 0deg (100)
-            const rotation = -180 + ((urvi / 100) * 180);
-            gaugeFill.style.transform = `rotate(${rotation}deg)`;
-            animateValue("urvi-number", 0, urvi, 1500);
-
             let urviCatText = urvi < 30 ? 'Healthy' : (urvi < 50 ? 'Low' : (urvi < 75 ? 'Medium' : 'High Vulnerability'));
             document.getElementById('urvi-category').innerText = urviCatText;
 
-            showToast('AI Simulation Selesai', 'success');
+            updateDashboardData();
         }
 
         function animateValue(id, start, end, duration, isPercent = false) {
