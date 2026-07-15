@@ -193,19 +193,12 @@
                 
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex space-x-8 items-center">
-                    <button onclick="navigate('home')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2 active" data-i18n="nav_home">Home</button>
-                    <button onclick="navigate('dashboard')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2" data-i18n="nav_dash">Dashboard</button>
-                    <button onclick="navigate('respi-screen')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2" data-i18n="nav_respi">RespiScreen</button>
-                    <button onclick="navigate('science')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2" data-i18n="nav_sci">Science Hub</button>
-                    <button onclick="navigate('coach')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2" data-i18n="nav_coach">AI Coach</button>
-                    
-                    <!-- Language Toggle -->
-                    <div class="relative group cursor-pointer flex items-center gap-1 bg-gray-50 hover:bg-gray-100 border border-borderLight px-3 py-1.5 rounded-full transition-colors shadow-sm" onclick="toggleLanguage()">
-                        <i class="fa-solid fa-globe text-primary"></i>
-                        <span id="current-lang-text" class="text-xs font-bold text-primary uppercase ml-1">EN</span>
-                    </div>
-
-                    <button onclick="navigate('dashboard')" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:bg-opacity-90 shadow-soft ripple transition-all transform hover:-translate-y-0.5" data-i18n="nav_portal">
+                    <button onclick="navigate('home')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2 active">Home</button>
+                    <button onclick="navigate('dashboard')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2">Dashboard</button>
+                    <button onclick="navigate('respi-screen')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2">RespiScreen</button>
+                    <button onclick="navigate('science')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2">Science Hub</button>
+                    <button onclick="navigate('coach')" class="nav-link text-textSecondary hover:text-primary transition-colors py-2">AI Coach</button>
+                    <button onclick="navigate('dashboard')" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:bg-opacity-90 shadow-soft ripple transition-all transform hover:-translate-y-0.5">
                         Open Portal
                     </button>
                 </div>
@@ -222,16 +215,11 @@
         <!-- Mobile Menu Panel -->
         <div id="mobile-menu" class="hidden md:hidden glass-dark absolute w-full text-white shadow-xl">
             <div class="px-4 pt-2 pb-6 space-y-1">
-                <button onclick="navigate('home'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10" data-i18n="nav_home">Home</button>
-                <button onclick="navigate('dashboard'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10" data-i18n="nav_dash">Dashboard</button>
-                <button onclick="navigate('respi-screen'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10" data-i18n="nav_respi">RespiScreen</button>
-                <button onclick="navigate('science'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10" data-i18n="nav_sci">Science Hub</button>
-                <button onclick="navigate('coach'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10" data-i18n="nav_coach">AI Coach</button>
-                
-                <div class="border-t border-white/20 my-2 pt-2"></div>
-                <button onclick="toggleLanguage(); toggleMobileMenu()" class="flex items-center w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">
-                    <i class="fa-solid fa-globe mr-2"></i> <span id="mobile-lang-text">Switch to ID</span>
-                </button>
+                <button onclick="navigate('home'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">Home</button>
+                <button onclick="navigate('dashboard'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">Master Dashboard</button>
+                <button onclick="navigate('respi-screen'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">RespiScreen & URVI</button>
+                <button onclick="navigate('science'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">VITASCIENCE</button>
+                <button onclick="navigate('coach'); toggleMobileMenu()" class="block w-full text-left px-3 py-3 rounded-md text-base font-medium hover:bg-white/10">AI Prevent Coach</button>
             </div>
         </div>
     </nav>
@@ -249,29 +237,29 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-24 lg:pt-32">
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                         <div class="animate-fade-in text-center lg:text-left">
-                            <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-secondary font-medium text-sm mb-6" data-i18n="hero_badge">
+                            <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-secondary font-medium text-sm mb-6">
                                 <i class="fa-solid fa-shield-halved mr-2"></i> AI-Powered Protection
                             </div>
-                            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary leading-tight mb-6" data-i18n="hero_title">
+                            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary leading-tight mb-6">
                                 Smart Urban <br>
                                 <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-info">Respiratory Wellness</span>
                             </h1>
-                            <p class="text-lg text-textSecondary mb-8 max-w-2xl mx-auto lg:mx-0" data-i18n="hero_desc">
-                                AI-based preventive health platform integrating pollution exposure monitoring, Casticin Science education, and personalized recommendations for healthy breathing in urban areas.
+                            <p class="text-lg text-textSecondary mb-8 max-w-2xl mx-auto lg:mx-0">
+                                Platform kesehatan preventif berbasis AI yang mengintegrasikan monitoring paparan polusi, edukasi Casticin Science, dan rekomendasi personal untuk pernapasan sehat di area urban.
                             </p>
                             <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                                <button onclick="navigate('respi-screen')" class="bg-primary text-white px-8 py-4 rounded-xl font-semibold shadow-soft hover:bg-opacity-90 ripple flex items-center justify-center transition-transform hover:-translate-y-1" data-i18n="hero_btn1">
-                                    Start Screening <i class="fa-solid fa-arrow-right ml-2"></i>
+                                <button onclick="navigate('respi-screen')" class="bg-primary text-white px-8 py-4 rounded-xl font-semibold shadow-soft hover:bg-opacity-90 ripple flex items-center justify-center transition-transform hover:-translate-y-1">
+                                    Mulai Skrining <i class="fa-solid fa-arrow-right ml-2"></i>
                                 </button>
-                                <button onclick="navigate('science')" class="glass text-primary px-8 py-4 rounded-xl font-semibold hover:bg-white/50 transition-all flex items-center justify-center" data-i18n="hero_btn2">
-                                    <i class="fa-solid fa-microscope mr-2"></i> Learn Science
+                                <button onclick="navigate('science')" class="glass text-primary px-8 py-4 rounded-xl font-semibold hover:bg-white/50 transition-all flex items-center justify-center">
+                                    <i class="fa-solid fa-microscope mr-2"></i> Pelajari Science
                                 </button>
                             </div>
                             
                             <div class="mt-10 flex items-center justify-center lg:justify-start gap-6 text-sm text-textSecondary font-medium">
-                                <div class="flex items-center" data-i18n="hero_val1"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Scientific Validation</div>
-                                <div class="flex items-center" data-i18n="hero_val2"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Real-time AI</div>
-                                <div class="flex items-center" data-i18n="hero_val3"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Privacy First</div>
+                                <div class="flex items-center"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Validasi Ilmiah</div>
+                                <div class="flex items-center"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Real-time AI</div>
+                                <div class="flex items-center"><i class="fa-solid fa-check-circle text-accent mr-2"></i> Privacy First</div>
                             </div>
                         </div>
                         
@@ -329,27 +317,27 @@
             <div class="py-20 bg-white reveal">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="text-center max-w-3xl mx-auto mb-16">
-                        <h2 class="text-3xl font-bold text-primary mb-4" data-i18n="feat_title">Integrated Preventive Ecosystem</h2>
-                        <p class="text-textSecondary" data-i18n="feat_desc">VITABREATH not only measures pollution, but provides personalized preventive steps based on phytotherapy and AI technology.</p>
+                        <h2 class="text-3xl font-bold text-primary mb-4">Ekosistem Pencegahan Terpadu</h2>
+                        <p class="text-textSecondary">VITABREATH tidak hanya mengukur polusi, tetapi memberikan langkah preventif yang dipersonalisasi berbasis fitoterapi dan teknologi AI.</p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                         <!-- Card 1 -->
                         <div class="bg-background rounded-2xl p-8 border border-borderLight hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                             <div class="w-14 h-14 rounded-xl bg-blue-100 text-secondary flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform"><i class="fa-solid fa-microscope"></i></div>
-                            <h3 class="text-xl font-bold text-primary mb-3" data-i18n="feat_c1_t">Nano-Phytotherapy</h3>
-                            <p class="text-textSecondary text-sm leading-relaxed" data-i18n="feat_c1_d">Scientific education on mucosal protection using nanoencapsulated Casticin formulation from Vitex trifolia.</p>
+                            <h3 class="text-xl font-bold text-primary mb-3">Nano-Phytotherapy</h3>
+                            <p class="text-textSecondary text-sm leading-relaxed">Edukasi ilmiah mengenai perlindungan mukosa menggunakan formulasi nanoenkapsulasi Casticin dari Vitex trifolia.</p>
                         </div>
                         <!-- Card 2 -->
                         <div class="bg-background rounded-2xl p-8 border border-borderLight hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                             <div class="w-14 h-14 rounded-xl bg-green-100 text-accent flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform"><i class="fa-solid fa-chart-pie"></i></div>
-                            <h3 class="text-xl font-bold text-primary mb-3" data-i18n="feat_c2_t">Smart Exposure</h3>
-                            <p class="text-textSecondary text-sm leading-relaxed" data-i18n="feat_c2_d">Monitoring personal PM2.5 and PM10 exposure based on daily activities and location in urban areas.</p>
+                            <h3 class="text-xl font-bold text-primary mb-3">Smart Exposure</h3>
+                            <p class="text-textSecondary text-sm leading-relaxed">Pemantauan paparan PM2.5 dan PM10 secara personal berdasarkan aktivitas harian dan lokasi di area urban.</p>
                         </div>
                         <!-- Card 3 -->
                         <div class="bg-background rounded-2xl p-8 border border-borderLight hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                             <div class="w-14 h-14 rounded-xl bg-orange-100 text-warning flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform"><i class="fa-solid fa-brain"></i></div>
-                            <h3 class="text-xl font-bold text-primary mb-3" data-i18n="feat_c3_t">AI Preventive Coach</h3>
-                            <p class="text-textSecondary text-sm leading-relaxed" data-i18n="feat_c3_d">Dynamic preventive recommendations, including AI-driven protective spray reminders.</p>
+                            <h3 class="text-xl font-bold text-primary mb-3">AI Preventive Coach</h3>
+                            <p class="text-textSecondary text-sm leading-relaxed">Rekomendasi langkah pencegahan dinamis, termasuk pengingat penggunaan spray pelindung berbasis AI.</p>
                         </div>
                     </div>
                 </div>
@@ -359,66 +347,66 @@
         <section id="view-respi-screen" class="view-section pt-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="mb-10">
-                    <h2 class="text-3xl font-bold text-primary mb-2" data-i18n="rs_title">RespiScreen & URVI</h2>
-                    <p class="text-textSecondary" data-i18n="rs_sub">Self-screening tool to measure respiratory risk and your vulnerability level to urban pollution.</p>
+                    <h2 class="text-3xl font-bold text-primary mb-2">RespiScreen & URVI</h2>
+                    <p class="text-textSecondary">Alat skrining mandiri untuk mengukur risiko pernapasan dan tingkat kerentanan Anda terhadap polusi urban.</p>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
                     <!-- Form Column -->
                     <div class="lg:col-span-7">
                         <div class="glass rounded-2xl p-8 border border-white">
-                            <h3 class="text-xl font-semibold border-b pb-4 mb-6" data-i18n="rs_form_t"><i class="fa-solid fa-clipboard-list text-secondary mr-2"></i> Health Data Form</h3>
+                            <h3 class="text-xl font-semibold border-b pb-4 mb-6"><i class="fa-solid fa-clipboard-list text-secondary mr-2"></i> Form Data Kesehatan</h3>
                             <form id="respiForm" class="space-y-6">
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                                     <div>
-                                        <label class="block text-sm font-medium text-textPrimary mb-1" data-i18n="rs_lbl_name">Full Name</label>
+                                        <label class="block text-sm font-medium text-textPrimary mb-1">Nama Lengkap</label>
                                         <input type="text" id="rs-name" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-all">
                                     </div>
                                     <div>
-                                        <label class="block text-sm font-medium text-textPrimary mb-1" data-i18n="rs_lbl_age">Age</label>
+                                        <label class="block text-sm font-medium text-textPrimary mb-1">Umur</label>
                                         <input type="number" id="rs-age" required min="10" max="100" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 focus:ring-2 focus:ring-secondary outline-none transition-all">
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label class="block text-sm font-medium text-textPrimary mb-1" data-i18n="rs_lbl_loc">Residence/Activity Location</label>
+                                    <label class="block text-sm font-medium text-textPrimary mb-1">Lokasi Tempat Tinggal/Aktivitas</label>
                                     <select id="rs-location" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 focus:ring-2 focus:ring-secondary outline-none bg-white">
-                                        <option value="high" data-i18n="rs_opt_high">City Center (Heavy Traffic/Industry)</option>
-                                        <option value="medium" data-i18n="rs_opt_med">Suburbs</option>
-                                        <option value="low" data-i18n="rs_opt_low">Rural / Green Area</option>
+                                        <option value="high">Pusat Kota (Padat Lalu Lintas/Industri)</option>
+                                        <option value="medium">Pinggiran Kota</option>
+                                        <option value="low">Pedesaan / Area Hijau</option>
                                     </select>
                                 </div>
 
                                 <div>
-                                    <label class="block text-sm font-medium text-textPrimary mb-1" data-i18n="rs_lbl_out">Outdoor Activity Duration (Hours/Day)</label>
-                                    <input type="range" id="rs-outdoor" min="0" max="12" value="4" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-secondary" oninput="document.getElementById('rs-outdoor-val').innerText = this.value + ' Hours'">
-                                    <div class="text-right text-xs text-textSecondary mt-1 font-medium" id="rs-outdoor-val">4 Hours</div>
+                                    <label class="block text-sm font-medium text-textPrimary mb-1">Durasi Aktivitas Luar Ruangan (Jam/Hari)</label>
+                                    <input type="range" id="rs-outdoor" min="0" max="12" value="4" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-secondary" oninput="document.getElementById('rs-outdoor-val').innerText = this.value + ' Jam'">
+                                    <div class="text-right text-xs text-textSecondary mt-1 font-medium" id="rs-outdoor-val">4 Jam</div>
                                 </div>
 
                                 <div class="space-y-3">
-                                    <p class="block text-sm font-medium text-textPrimary" data-i18n="rs_lbl_risk">Risk Factors & Symptoms</p>
+                                    <p class="block text-sm font-medium text-textPrimary">Faktor Risiko & Gejala</p>
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                         <label class="flex items-center p-3 border rounded-lg hover:bg-gray-50 cursor-pointer transition-colors">
                                             <input type="checkbox" id="rs-smoke" class="w-4 h-4 text-secondary rounded focus:ring-secondary">
-                                            <span class="ml-2 text-sm text-textPrimary" data-i18n="rs_chk_smoke">Smoker (Active/Passive)</span>
+                                            <span class="ml-2 text-sm text-textPrimary">Perokok (Aktif/Pasif)</span>
                                         </label>
                                         <label class="flex items-center p-3 border rounded-lg hover:bg-gray-50 cursor-pointer transition-colors">
                                             <input type="checkbox" id="rs-asthma" class="w-4 h-4 text-secondary rounded focus:ring-secondary">
-                                            <span class="ml-2 text-sm text-textPrimary" data-i18n="rs_chk_asthma">History of Asthma/COPD</span>
+                                            <span class="ml-2 text-sm text-textPrimary">Riwayat Asma/PPOK</span>
                                         </label>
                                         <label class="flex items-center p-3 border rounded-lg hover:bg-gray-50 cursor-pointer transition-colors">
                                             <input type="checkbox" id="rs-allergy" class="w-4 h-4 text-secondary rounded focus:ring-secondary">
-                                            <span class="ml-2 text-sm text-textPrimary" data-i18n="rs_chk_allergy">Dust/Air Allergy</span>
+                                            <span class="ml-2 text-sm text-textPrimary">Alergi Debu/Udara</span>
                                         </label>
                                         <label class="flex items-center p-3 border rounded-lg hover:bg-gray-50 cursor-pointer transition-colors">
                                             <input type="checkbox" id="rs-cough" class="w-4 h-4 text-secondary rounded focus:ring-secondary">
-                                            <span class="ml-2 text-sm text-textPrimary" data-i18n="rs_chk_cough">Frequent Cough/Shortness of Breath</span>
+                                            <span class="ml-2 text-sm text-textPrimary">Sering Batuk/Sesak Napas</span>
                                         </label>
                                     </div>
                                 </div>
 
-                                <button type="submit" class="w-full bg-primary text-white py-3.5 rounded-xl font-medium shadow-soft hover:bg-opacity-90 transition-all ripple" data-i18n="rs_btn_sub">
-                                    Run AI Simulation <i class="fa-solid fa-wand-magic-sparkles ml-2"></i>
+                                <button type="submit" class="w-full bg-primary text-white py-3.5 rounded-xl font-medium shadow-soft hover:bg-opacity-90 transition-all ripple">
+                                    Jalankan AI Simulation <i class="fa-solid fa-wand-magic-sparkles ml-2"></i>
                                 </button>
                             </form>
                         </div>
@@ -427,9 +415,9 @@
                     <!-- Results Column -->
                     <div class="lg:col-span-5 space-y-6">
                         <!-- Initialization State -->
-                        <div id="rs-empty-state" class="h-full glass rounded-2xl flex flex-col items-center justify-center p-10 text-center text-textSecondary border border-white" data-i18n="rs_empty">
+                        <div id="rs-empty-state" class="h-full glass rounded-2xl flex flex-col items-center justify-center p-10 text-center text-textSecondary border border-white">
                             <i class="fa-solid fa-file-medical text-6xl mb-4 opacity-20"></i>
-                            <p>Fill out the form to see your respiratory risk analysis results.</p>
+                            <p>Isi formulir di samping untuk melihat hasil analisis risiko pernapasan Anda.</p>
                         </div>
 
                         <!-- Result State (Hidden initially) -->
@@ -437,7 +425,7 @@
                             
                             <!-- RespiScreen Score -->
                             <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden">
-                                <h4 class="font-bold text-primary mb-2" data-i18n="rs_score_t">RespiScreen Risk Score</h4>
+                                <h4 class="font-bold text-primary mb-2">RespiScreen Risk Score</h4>
                                 <div class="flex items-center justify-between">
                                     <div class="w-32 h-32 relative">
                                         <svg viewBox="0 0 36 36" class="circular-chart">
@@ -456,9 +444,9 @@
                             <!-- URVI Score -->
                             <div class="bg-gradient-to-br from-[#0F4C81] to-[#1a65a3] rounded-2xl p-6 shadow-soft text-white relative">
                                 <div class="absolute top-0 right-0 w-32 h-32 bg-white opacity-5 rounded-full -mr-10 -mt-10 blur-xl"></div>
-                                <h4 class="font-bold mb-4 flex justify-between items-center" data-i18n="rs_urvi_t">
+                                <h4 class="font-bold mb-4 flex justify-between items-center">
                                     Urban Respiratory Vulnerability Index
-                                    <i class="fa-solid fa-circle-info text-white/50 text-sm cursor-help tooltip-trigger" data-i18n-title="urvi_tt" title="Environmental and physiological vulnerability index (0-100)."></i>
+                                    <i class="fa-solid fa-circle-info text-white/50 text-sm cursor-help tooltip-trigger" title="Indeks kerentanan berbasis lingkungan dan fisiologis (0-100)."></i>
                                 </h4>
                                 
                                 <div class="gauge-container mb-2">
@@ -475,8 +463,8 @@
                             </div>
 
                             <!-- Quick Action -->
-                            <button onclick="navigate('dashboard')" class="w-full glass text-primary py-3 rounded-xl font-medium border border-blue-200 hover:bg-blue-50 transition-colors flex items-center justify-center" data-i18n="rs_btn_dash">
-                                Open Full Dashboard <i class="fa-solid fa-arrow-right ml-2"></i>
+                            <button onclick="navigate('dashboard')" class="w-full glass text-primary py-3 rounded-xl font-medium border border-blue-200 hover:bg-blue-50 transition-colors flex items-center justify-center">
+                                Buka Dashboard Lengkap <i class="fa-solid fa-arrow-right ml-2"></i>
                             </button>
 
                         </div>
@@ -491,13 +479,13 @@
                 <!-- Dashboard Header -->
                 <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
                     <div>
-                        <h2 class="text-2xl font-bold text-primary" data-i18n="dash_title">Wellness Dashboard</h2>
-                        <p class="text-sm text-textSecondary" id="dash-greeting">Welcome back, Guest.</p>
+                        <h2 class="text-2xl font-bold text-primary">Wellness Dashboard</h2>
+                        <p class="text-sm text-textSecondary" id="dash-greeting">Welcome back, User.</p>
                     </div>
                     <div class="flex items-center gap-3 bg-white px-4 py-2 rounded-xl shadow-sm border border-gray-100">
                         <div class="text-right">
-                            <p class="text-[10px] uppercase text-textSecondary font-bold" data-i18n="dash_curr">Current AQI</p>
-                            <p class="font-bold text-warning text-lg leading-none"><span id="dash-aqi-val">124</span> <span class="text-xs font-normal text-gray-500">Unhealthy</span></p>
+                            <p class="text-[10px] uppercase text-textSecondary font-bold">Current AQI</p>
+                            <p class="font-bold text-warning text-lg leading-none">124 <span class="text-xs font-normal text-gray-500">Unhealthy</span></p>
                         </div>
                         <i class="fa-solid fa-cloud-meatball text-2xl text-gray-400"></i>
                     </div>
@@ -511,10 +499,10 @@
                         <!-- Passport Card -->
                         <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
                             <div class="flex justify-between items-center mb-6">
-                                <h3 class="font-bold text-primary text-lg" data-i18n="dash_c1_t"><i class="fa-solid fa-passport text-secondary mr-2"></i> Smart Exposure Passport</h3>
+                                <h3 class="font-bold text-primary text-lg"><i class="fa-solid fa-passport text-secondary mr-2"></i> Smart Exposure Passport</h3>
                                 <select class="text-sm bg-gray-50 border-none rounded-lg p-1 outline-none text-textSecondary cursor-pointer">
-                                    <option data-i18n="dash_sel_w">This Week</option>
-                                    <option data-i18n="dash_sel_m">This Month</option>
+                                    <option>Minggu Ini</option>
+                                    <option>Bulan Ini</option>
                                 </select>
                             </div>
                             
@@ -733,7 +721,113 @@
                 </div>
 
             </div>
-        <script>
+        </section>
+
+        <section id="view-coach" class="view-section pt-6 pb-10">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6">
+                
+                <div class="glass rounded-2xl border border-gray-200 shadow-lg overflow-hidden flex flex-col h-[75vh]">
+                    
+                    <!-- Chat Header -->
+                    <div class="bg-primary text-white p-4 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="relative">
+                                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                                    <i class="fa-solid fa-robot text-primary text-xl"></i>
+                                </div>
+                                <div class="absolute bottom-0 right-0 w-3 h-3 bg-accent rounded-full border-2 border-primary"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-bold leading-tight">VITA AI Coach</h3>
+                                <p class="text-xs text-white/70">Personalized Preventive Expert</p>
+                            </div>
+                        </div>
+                        <button class="text-white/70 hover:text-white" onclick="resetChat()" title="Reset Konteks"><i class="fa-solid fa-rotate-right"></i></button>
+                    </div>
+
+                    <!-- Chat Area -->
+                    <div id="chat-box" class="flex-1 overflow-y-auto p-4 flex flex-col bg-background">
+                        <!-- Welcome Message -->
+                        <div class="chat-bubble chat-bot animate-slide-up">
+                            Halo! Saya VITA AI Coach. Berdasarkan data RespiScreen terakhir Anda (URVI: <span id="coach-urvi-display" class="font-bold">--</span>), saya siap membantu. 
+                            <br><br>Ada keluhan hari ini atau ingin tips aktivitas di luar ruangan?
+                        </div>
+                    </div>
+
+                    <!-- Input Area -->
+                    <div class="p-3 bg-white border-t border-gray-200">
+                        <!-- Suggested chips -->
+                        <div class="flex gap-2 mb-3 overflow-x-auto pb-1" id="chat-suggestions">
+                            <button class="whitespace-nowrap px-3 py-1 bg-gray-100 hover:bg-blue-50 text-xs rounded-full border border-gray-200 transition-colors" onclick="sendSuggested('Polusi hari ini tinggi?')">Polusi hari ini tinggi?</button>
+                            <button class="whitespace-nowrap px-3 py-1 bg-gray-100 hover:bg-blue-50 text-xs rounded-full border border-gray-200 transition-colors" onclick="sendSuggested('Kapan pakai spray?')">Kapan pakai spray?</button>
+                            <button class="whitespace-nowrap px-3 py-1 bg-gray-100 hover:bg-blue-50 text-xs rounded-full border border-gray-200 transition-colors" onclick="sendSuggested('Saya merasa sesak')">Saya merasa sesak</button>
+                        </div>
+                        <form id="chatForm" class="flex gap-2">
+                            <input type="text" id="chat-input" placeholder="Tanyakan seputar kesehatan pernapasan..." class="flex-1 px-4 py-2 bg-gray-50 border border-gray-200 rounded-full focus:outline-none focus:ring-2 focus:ring-secondary text-sm" autocomplete="off">
+                            <button type="submit" class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center hover:bg-primary transition-colors shadow-md shrink-0">
+                                <i class="fa-solid fa-paper-plane text-sm"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fa-solid fa-lungs text-primary text-2xl mr-2"></i>
+                        <span class="font-bold text-xl tracking-tight text-primary">VITA<span class="text-secondary">BREATH</span></span>
+                    </div>
+                    <p class="text-textSecondary text-sm max-w-sm mb-4">
+                        Smart Urban Respiratory Wellness Platform. Mengintegrasikan fitoterapi Casticin dan kecerdasan buatan untuk masa depan pernapasan kota yang lebih sehat.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary mb-4">Platform</h4>
+                    <ul class="space-y-2 text-sm text-textSecondary">
+                        <li><a href="#" onclick="navigate('respi-screen')" class="hover:text-secondary">RespiScreen</a></li>
+                        <li><a href="#" onclick="navigate('dashboard')" class="hover:text-secondary">Exposure Dashboard</a></li>
+                        <li><a href="#" onclick="navigate('science')" class="hover:text-secondary">VITASCIENCE</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-textSecondary">
+                        <li><i class="fa-solid fa-envelope mr-2"></i> support@vitabreath.id</li>
+                        <li><i class="fa-solid fa-building mr-2"></i> Health Tech Hub, Jakarta</li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-primary"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-primary"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-primary"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-textSecondary">
+                <p>&copy; 2026 VITABREATH Platform. Hak Cipta Dilindungi.</p>
+                <div class="space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-primary">Privacy Policy</a>
+                    <a href="#" class="hover:text-primary">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Floating Action Button (Back to top) -->
+    <button id="fab" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center transform scale-0 transition-transform duration-300 hover:bg-secondary z-40">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
         /**
          * VITABREATH Platform - Core Logic
          * Pure Vanilla JS Implementation
@@ -745,114 +839,8 @@
             respiScore: 0,
             urviScore: 0,
             riskLevel: 'Unknown',
-            aqi: Math.floor(Math.random() * 50) + 80, // Mock AQI 80-130
-            lang: 'en'
+            aqi: Math.floor(Math.random() * 50) + 80 // Mock AQI 80-130
         };
-
-        // Translations Dictionary
-        const translations = {
-            en: {
-                nav_home: "Home", nav_dash: "Dashboard", nav_respi: "RespiScreen", nav_sci: "Science Hub", nav_coach: "AI Coach", nav_portal: "Open Portal",
-                hero_badge: "<i class='fa-solid fa-shield-halved mr-2'></i> AI-Powered Protection",
-                hero_title: "Smart Urban <br> <span class='text-transparent bg-clip-text bg-gradient-to-r from-secondary to-info'>Respiratory Wellness</span>",
-                hero_desc: "AI-based preventive health platform integrating pollution exposure monitoring, Casticin Science education, and personalized recommendations for healthy breathing in urban areas.",
-                hero_btn1: "Start Screening <i class='fa-solid fa-arrow-right ml-2'></i>",
-                hero_btn2: "<i class='fa-solid fa-microscope mr-2'></i> Learn Science",
-                hero_val1: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Scientific Validation",
-                hero_val2: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Real-time AI",
-                hero_val3: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Privacy First",
-                feat_title: "Integrated Preventive Ecosystem",
-                feat_desc: "VITABREATH not only measures pollution, but provides personalized preventive steps based on phytotherapy and AI technology.",
-                feat_c1_t: "Nano-Phytotherapy", feat_c1_d: "Scientific education on mucosal protection using nanoencapsulated Casticin formulation from Vitex trifolia.",
-                feat_c2_t: "Smart Exposure", feat_c2_d: "Monitoring personal PM2.5 and PM10 exposure based on daily activities and location in urban areas.",
-                feat_c3_t: "AI Preventive Coach", feat_c3_d: "Dynamic preventive recommendations, including AI-driven protective spray reminders.",
-                rs_title: "RespiScreen & URVI", rs_sub: "Self-screening tool to measure respiratory risk and your vulnerability level to urban pollution.",
-                rs_form_t: "<i class='fa-solid fa-clipboard-list text-secondary mr-2'></i> Health Data Form",
-                rs_lbl_name: "Full Name", rs_lbl_age: "Age", rs_lbl_loc: "Residence/Activity Location",
-                rs_opt_high: "City Center (Heavy Traffic/Industry)", rs_opt_med: "Suburbs", rs_opt_low: "Rural / Green Area",
-                rs_lbl_out: "Outdoor Activity Duration (Hours/Day)", rs_lbl_risk: "Risk Factors & Symptoms",
-                rs_chk_smoke: "Smoker (Active/Passive)", rs_chk_asthma: "History of Asthma/COPD", rs_chk_allergy: "Dust/Air Allergy", rs_chk_cough: "Frequent Cough/Shortness of Breath",
-                rs_btn_sub: "Run AI Simulation <i class='fa-solid fa-wand-magic-sparkles ml-2'></i>",
-                rs_empty: "<i class='fa-solid fa-file-medical text-6xl mb-4 opacity-20'></i><p>Fill out the form to see your respiratory risk analysis results.</p>",
-                rs_score_t: "RespiScreen Risk Score", 
-                rs_urvi_t: "Urban Respiratory Vulnerability Index <i class='fa-solid fa-circle-info text-white/50 text-sm cursor-help tooltip-trigger' data-i18n-title='urvi_tt'></i>",
-                urvi_tt: "Environmental and physiological vulnerability index (0-100).",
-                rs_btn_dash: "Open Full Dashboard <i class='fa-solid fa-arrow-right ml-2'></i>",
-                dash_title: "Wellness Dashboard", dash_curr: "Current AQI",
-                dash_c1_t: "<i class='fa-solid fa-passport text-secondary mr-2'></i> Smart Exposure Passport",
-                dash_sel_w: "This Week", dash_sel_m: "This Month", dash_greet: "Welcome back",
-                cat_high: "High Risk", cat_mod: "Moderate Risk", cat_low: "Low Risk",
-                desc_high: "High respiratory risk. Highly recommended to routinely use VITABREATH Spray and masks outdoors.",
-                desc_mod: "Moderate risk. Consider using protection when AQI shows unhealthy levels.",
-                desc_low: "Relatively low risk. Maintain a healthy lifestyle and monitor AQI before long activities."
-            },
-            id: {
-                nav_home: "Beranda", nav_dash: "Dashboard", nav_respi: "RespiScreen", nav_sci: "Science Hub", nav_coach: "AI Coach", nav_portal: "Buka Portal",
-                hero_badge: "<i class='fa-solid fa-shield-halved mr-2'></i> Proteksi Berbasis AI",
-                hero_title: "Smart Urban <br> <span class='text-transparent bg-clip-text bg-gradient-to-r from-secondary to-info'>Kesehatan Respiratori</span>",
-                hero_desc: "Platform kesehatan preventif berbasis AI yang mengintegrasikan monitoring paparan polusi, edukasi Casticin Science, dan rekomendasi personal untuk pernapasan sehat di area urban.",
-                hero_btn1: "Mulai Skrining <i class='fa-solid fa-arrow-right ml-2'></i>",
-                hero_btn2: "<i class='fa-solid fa-microscope mr-2'></i> Pelajari Science",
-                hero_val1: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Validasi Ilmiah",
-                hero_val2: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Real-time AI",
-                hero_val3: "<i class='fa-solid fa-check-circle text-accent mr-2'></i> Privacy First",
-                feat_title: "Ekosistem Pencegahan Terpadu",
-                feat_desc: "VITABREATH tidak hanya mengukur polusi, tetapi memberikan langkah preventif yang dipersonalisasi berbasis fitoterapi dan teknologi AI.",
-                feat_c1_t: "Nano-Phytotherapy", feat_c1_d: "Edukasi ilmiah mengenai perlindungan mukosa menggunakan formulasi nanoenkapsulasi Casticin dari Vitex trifolia.",
-                feat_c2_t: "Smart Exposure", feat_c2_d: "Pemantauan paparan PM2.5 dan PM10 secara personal berdasarkan aktivitas harian dan lokasi di area urban.",
-                feat_c3_t: "AI Preventive Coach", feat_c3_d: "Rekomendasi langkah pencegahan dinamis, termasuk pengingat penggunaan spray pelindung berbasis AI.",
-                rs_title: "RespiScreen & URVI", rs_sub: "Alat skrining mandiri untuk mengukur risiko pernapasan dan tingkat kerentanan Anda terhadap polusi urban.",
-                rs_form_t: "<i class='fa-solid fa-clipboard-list text-secondary mr-2'></i> Form Data Kesehatan",
-                rs_lbl_name: "Nama Lengkap", rs_lbl_age: "Umur", rs_lbl_loc: "Lokasi Tempat Tinggal/Aktivitas",
-                rs_opt_high: "Pusat Kota (Padat Lalu Lintas/Industri)", rs_opt_med: "Pinggiran Kota", rs_opt_low: "Pedesaan / Area Hijau",
-                rs_lbl_out: "Durasi Aktivitas Luar Ruangan (Jam/Hari)", rs_lbl_risk: "Faktor Risiko & Gejala",
-                rs_chk_smoke: "Perokok (Aktif/Pasif)", rs_chk_asthma: "Riwayat Asma/PPOK", rs_chk_allergy: "Alergi Debu/Udara", rs_chk_cough: "Sering Batuk/Sesak Napas",
-                rs_btn_sub: "Jalankan AI Simulation <i class='fa-solid fa-wand-magic-sparkles ml-2'></i>",
-                rs_empty: "<i class='fa-solid fa-file-medical text-6xl mb-4 opacity-20'></i><p>Isi formulir di samping untuk melihat hasil analisis risiko pernapasan Anda.</p>",
-                rs_score_t: "RespiScreen Risk Score", 
-                rs_urvi_t: "Urban Respiratory Vulnerability Index <i class='fa-solid fa-circle-info text-white/50 text-sm cursor-help tooltip-trigger' data-i18n-title='urvi_tt'></i>",
-                urvi_tt: "Indeks kerentanan berbasis lingkungan dan fisiologis (0-100).",
-                rs_btn_dash: "Buka Dashboard Lengkap <i class='fa-solid fa-arrow-right ml-2'></i>",
-                dash_title: "Wellness Dashboard", dash_curr: "Current AQI",
-                dash_c1_t: "<i class='fa-solid fa-passport text-secondary mr-2'></i> Smart Exposure Passport",
-                dash_sel_w: "Minggu Ini", dash_sel_m: "Bulan Ini", dash_greet: "Selamat datang kembali",
-                cat_high: "Risiko Tinggi", cat_mod: "Risiko Moderat", cat_low: "Risiko Rendah",
-                desc_high: "Risiko pernapasan tinggi. Sangat disarankan rutin menggunakan VITABREATH Spray dan masker di luar ruangan.",
-                desc_mod: "Risiko moderat. Pertimbangkan penggunaan proteksi saat AQI menunjukkan angka tidak sehat.",
-                desc_low: "Risiko relatif rendah. Jaga pola hidup sehat dan pantau AQI sebelum aktivitas panjang."
-            }
-        };
-
-        function toggleLanguage() {
-            state.lang = state.lang === 'en' ? 'id' : 'en';
-            applyLanguage();
-        }
-
-        function applyLanguage() {
-            // Apply normal text / innerHTML
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (translations[state.lang] && translations[state.lang][key]) {
-                    el.innerHTML = translations[state.lang][key];
-                }
-            });
-
-            // Apply specific attributes (like titles)
-            document.querySelectorAll('[data-i18n-title]').forEach(el => {
-                const key = el.getAttribute('data-i18n-title');
-                if (translations[state.lang] && translations[state.lang][key]) {
-                    el.setAttribute('title', translations[state.lang][key]);
-                }
-            });
-
-            // Update UI toggles
-            document.getElementById('current-lang-text').innerText = state.lang.toUpperCase();
-            document.getElementById('mobile-lang-text').innerText = state.lang === 'en' ? 'Switch to ID' : 'Switch to EN';
-            
-            // Re-render strings derived dynamically
-            updateDashboardData();
-            if (state.user.dataEntered) processRespiScreen(true);
-        }
 
         // Chart Instances
         let exposureChartInstance = null;
@@ -866,10 +854,7 @@
                 setTimeout(() => { document.getElementById('loader').style.display = 'none'; }, 500);
             }, 800); // Fake loading time for premium feel
 
-            // Initialize App
-            document.getElementById('dash-aqi-val').innerText = state.aqi;
-            applyLanguage(); // Run language setup based on default state
-            
+            // Setup Event Listeners
             setupScrollReveal();
             setupAccordions();
             setupFormSubmissions();
@@ -879,31 +864,32 @@
             window.addEventListener('scroll', handleScroll);
         });
 
+        // --- Navigation (SPA Logic) ---
         function navigate(viewId) {
             // Hide all views
             document.querySelectorAll('.view-section').forEach(el => {
                 el.classList.remove('active');
             });
-            
             // Show target view
-            const targetView = document.getElementById('view-' + viewId);
-            if (targetView) {
-                targetView.classList.add('active');
+            const target = document.getElementById('view-' + viewId);
+            if(target) {
+                target.classList.add('active');
+                window.scrollTo(0,0);
             }
 
             // Update Nav styling
             document.querySelectorAll('.nav-link').forEach(el => {
                 el.classList.remove('active');
-                if (el.getAttribute('onclick') && el.getAttribute('onclick').includes(viewId)) {
-                    el.classList.add('active');
+                if(el.innerText.toLowerCase().includes(viewId.replace('-','').substring(0,4))) {
+                    el.classList.add('active'); // fuzzy match for simple active state
                 }
             });
 
             // Specific view logic trigger
             if(viewId === 'dashboard') updateDashboardData();
-            
-            // Scroll to top
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            if(viewId === 'coach' && state.dataEntered) {
+                document.getElementById('coach-urvi-display').innerText = state.urviScore;
+            }
         }
 
         function toggleMobileMenu() {
@@ -1003,103 +989,83 @@
             });
         }
 
-        function processRespiScreen(isReRender = false) {
-            let name, age, loc, outdoor, smoke, asthma, allergy, cough;
+        function processRespiScreen() {
+            // Get values
+            const name = document.getElementById('rs-name').value;
+            const age = parseInt(document.getElementById('rs-age').value);
+            const loc = document.getElementById('rs-location').value;
+            const outdoor = parseInt(document.getElementById('rs-outdoor').value);
+            const smoke = document.getElementById('rs-smoke').checked;
+            const asthma = document.getElementById('rs-asthma').checked;
+            const allergy = document.getElementById('rs-allergy').checked;
+            const cough = document.getElementById('rs-cough').checked;
+
+            // Algorithm Simulation (Mock AI weights)
+            let riskPoints = 0;
             
-            // Get values only if not a language re-render
-            if (!isReRender) {
-                name = document.getElementById('rs-name').value;
-                age = parseInt(document.getElementById('rs-age').value);
-                loc = document.getElementById('rs-location').value;
-                outdoor = parseInt(document.getElementById('rs-outdoor').value);
-                smoke = document.getElementById('rs-smoke').checked;
-                asthma = document.getElementById('rs-asthma').checked;
-                allergy = document.getElementById('rs-allergy').checked;
-                cough = document.getElementById('rs-cough').checked;
+            // Age factor
+            if (age > 60 || age < 12) riskPoints += 15;
+            else if (age > 45) riskPoints += 5;
 
-                // Update State base data
-                state.user.name = name;
-                state.user.dataEntered = true;
-                
-                // Algorithm Simulation (Mock AI weights)
-                let riskPoints = 0;
-                if (age > 60 || age < 12) riskPoints += 15;
-                else if (age > 45) riskPoints += 5;
-                
-                if (loc === 'high') riskPoints += 20;
-                else if (loc === 'medium') riskPoints += 10;
-                
-                riskPoints += (outdoor * 2.5); 
-                
-                if (smoke) riskPoints += 25;
-                if (asthma) riskPoints += 20;
-                if (allergy) riskPoints += 10;
-                if (cough) riskPoints += 10;
+            // Environment
+            if (loc === 'high') riskPoints += 20;
+            else if (loc === 'medium') riskPoints += 10;
 
-                state.urviScore = Math.min(100, Math.round(riskPoints));
-                state.respiScore = Math.round((state.urviScore / 100) * 100);
-            }
+            // Exposure
+            riskPoints += (outdoor * 2.5); 
 
-            const urvi = state.urviScore;
-            const scorePct = state.respiScore;
+            // Health History
+            if (smoke) riskPoints += 25;
+            if (asthma) riskPoints += 20;
+            if (allergy) riskPoints += 10;
+            if (cough) riskPoints += 10;
 
-            // Determine Category with i18n
-            let cat = translations[state.lang].cat_low, color = '#2ECC71', desc = translations[state.lang].desc_low;
-            if (urvi > 75) { 
-                cat = translations[state.lang].cat_high; 
-                color = '#E74C3C'; 
-                desc = translations[state.lang].desc_high; 
-                state.riskLevel = 'High'; 
-            } else if (urvi > 45) { 
-                cat = translations[state.lang].cat_mod; 
-                color = '#F39C12'; 
-                desc = translations[state.lang].desc_mod; 
-                state.riskLevel = 'Moderate'; 
-            } else { 
-                state.riskLevel = 'Low'; 
-            }
+            // Normalize to 0-100
+            let urvi = Math.min(100, Math.round(riskPoints));
+            let scorePct = Math.round((urvi / 100) * 100);
+
+            // Determine Category
+            let cat = 'Low Risk', color = '#2ECC71', desc = '';
+            if (urvi > 75) { cat = 'High Risk'; color = '#E74C3C'; desc = 'Risiko pernapasan tinggi. Sangat disarankan rutin menggunakan VITABREATH Spray dan masker di luar ruangan.'; state.riskLevel = 'High'; }
+            else if (urvi > 45) { cat = 'Moderate Risk'; color = '#F39C12'; desc = 'Risiko moderat. Pertimbangkan penggunaan proteksi saat AQI menunjukkan angka tidak sehat.'; state.riskLevel = 'Moderate'; }
+            else { desc = 'Risiko relatif rendah. Jaga pola hidup sehat dan pantau AQI sebelum aktivitas panjang.'; state.riskLevel = 'Low'; }
+
+            // Update State
+            state.user.name = name;
+            state.user.dataEntered = true;
+            state.urviScore = urvi;
+            state.respiScore = scorePct;
 
             // Update UI
             document.getElementById('rs-empty-state').classList.add('hidden');
             const resultState = document.getElementById('rs-result-state');
             resultState.classList.remove('hidden');
+            resultState.classList.add('animate-slide-up');
 
+            // Animate Ring
             const ring = document.getElementById('rs-ring');
-            const gaugeFill = document.getElementById('urvi-fill');
-            const rotation = -180 + ((urvi / 100) * 180);
-
-            if(!isReRender) {
-                resultState.classList.add('animate-slide-up');
-                
-                // Animate elements
-                ring.style.stroke = color;
-                setTimeout(() => { ring.setAttribute('stroke-dasharray', `${scorePct}, 100`); }, 100);
-                animateValue("rs-score-text", 0, scorePct, 1500, true);
-                
-                gaugeFill.style.transform = `rotate(${rotation}deg)`;
-                animateValue("urvi-number", 0, urvi, 1500);
-
-                showToast(state.lang === 'en' ? 'AI Simulation Complete' : 'AI Simulation Selesai', 'success');
-            } else {
-                // Instant update for language toggle
-                ring.style.stroke = color;
-                ring.setAttribute('stroke-dasharray', `${scorePct}, 100`);
-                document.getElementById("rs-score-text").innerHTML = scorePct + '%';
-                
-                gaugeFill.style.transform = `rotate(${rotation}deg)`;
-                document.getElementById('urvi-number').innerHTML = urvi;
-            }
+            ring.style.stroke = color;
+            setTimeout(() => { ring.setAttribute('stroke-dasharray', `${scorePct}, 100`); }, 100);
             
-            // Text Updates
+            // Animate Numbers
+            animateValue("rs-score-text", 0, scorePct, 1500, true);
+            
             document.getElementById('rs-badge').innerText = cat;
             document.getElementById('rs-badge').style.backgroundColor = color + '20';
             document.getElementById('rs-badge').style.color = color;
             document.getElementById('rs-desc').innerText = desc;
 
+            // Animate Gauge URVI
+            const gaugeFill = document.getElementById('urvi-fill');
+            // Rotation mapping: -180deg (0) to 0deg (100)
+            const rotation = -180 + ((urvi / 100) * 180);
+            gaugeFill.style.transform = `rotate(${rotation}deg)`;
+            animateValue("urvi-number", 0, urvi, 1500);
+
             let urviCatText = urvi < 30 ? 'Healthy' : (urvi < 50 ? 'Low' : (urvi < 75 ? 'Medium' : 'High Vulnerability'));
             document.getElementById('urvi-category').innerText = urviCatText;
 
-            updateDashboardData();
+            showToast('AI Simulation Selesai', 'success');
         }
 
         function animateValue(id, start, end, duration, isPercent = false) {
@@ -1172,8 +1138,10 @@
         }
 
         function updateDashboardData() {
-            let greetingStr = translations[state.lang].dash_greet || "Welcome back";
-            document.getElementById('dash-greeting').innerText = `${greetingStr}, ${state.user.name}.`;
+            document.getElementById('dash-greeting').innerText = `Welcome back, ${state.user.name}.`;
+            // In a real app, we'd update chart data based on state here.
+            // exposureChartInstance.data.datasets[0].data = calculateNewData(state);
+            // exposureChartInstance.update();
         }
 
         // --- Logic: Smart Dose Reminder ---
